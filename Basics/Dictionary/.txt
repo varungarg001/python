@@ -1,0 +1,6 @@
+pair={key:meaning}
+
+1 - key-value pair
+2 - unordered befor py3.7 now ordered
+3- mutuable
+4-dynamic

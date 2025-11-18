@@ -1,0 +1,9 @@
+1. immutuable
+2-heterogenous
+3- tuple - {}
+
+len()
+min max
+count()
+index()
+sort
